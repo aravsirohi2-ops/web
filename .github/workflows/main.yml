@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sipnix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      text-align: center;
+    }
+
+    header {
+      background: white;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      width: 160px;
+    }
+
+    h1 {
+      color: #1a73e8;
+      margin-top: 10px;
+    }
+
+    main {
+      margin: 20px auto;
+      max-width: 1000px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 700px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+    }
+
+    p {
+      color: #555;
+      max-width: 600px;
+      margin: 20px auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="assets/logo/sipnix-logo.png" alt="Sipnix Logo" class="logo">
+    <h1>Sipnix</h1>
+  </header>
+
+  <main>
+    <p>Check out our MEDO project below:</p>
+
+    <!-- Embed MEDO Website -->
+    <iframe src="https://app-8d5px5sdd9tt.appmedo.com" title="MEDO Website"></iframe>
+  </main>
+
+</body>
+</html>
